@@ -1,0 +1,23 @@
+# Lean 4 / Lake build artifacts and packages
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+
+# Workspace-local manuscript and working files (excluded from public Lean repository)
+/paper/
+/scripts/
+/Blueprint.md
+/.licenses/
+
+# OS, editor, and temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.vscode/
+.idea/

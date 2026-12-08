@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "Exact Stopping Times and Super-Linear Lower Bounds for the Polynomial Collatz Map over F_2[x] (Lean 4 Formalization)"
+message: "If you use this formalization, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Gao
+    given-names: Guanjie
+    affiliation: "School of Mathematical Sciences, Nankai University"
+    orcid: "https://orcid.org/0009-0001-7122-2466"
+    email: "gaoguanjienku@mail.nankai.edu.cn"
+license: Apache-2.0
+repository-code: "https://github.com/gaoguanjie/poly-collatz-lean4"
+keywords:
+  - Polynomial Collatz map
+  - Stopping time
+  - Finite fields
+  - Lean 4 formalization
+  - Mathlib4
+  - Lucas's theorem
+preferred-citation:
+  type: article
+  title: "Exact Stopping Times and Super-Linear Lower Bounds for the Polynomial Collatz Map over F_2[x]"
+  authors:
+    - family-names: Gao
+      given-names: Guanjie
+      affiliation: "School of Mathematical Sciences, Nankai University"
+      orcid: "https://orcid.org/0009-0001-7122-2466"
+      email: "gaoguanjienku@mail.nankai.edu.cn"
+  year: 2026
+  journal: "Finite Fields and Their Applications"
+  notes: "Submitted manuscript"
