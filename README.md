@@ -5,7 +5,7 @@
 [![Sorry count](https://img.shields.io/badge/sorry-0-brightgreen)](#quick-reproduction--verification)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-yellow.svg)](LICENSE)
 
-<!-- ZENODO_DOI_PLACEHOLDER -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985837.svg)](https://doi.org/10.5281/zenodo.24985837)
 
 **Author:** Guanjie Gao (School of Mathematical Sciences, Nankai University; ORCID: [0009-0001-7122-2466](https://orcid.org/0009-0001-7122-2466))
 **Status:** Accompanying Lean 4 formalization for the manuscript submitted to *Finite Fields and Their Applications*.
@@ -105,3 +105,17 @@ Additional repository files:
 ## License & Citation
 
 This formalization is released under the [Apache License 2.0](LICENSE) (Copyright 2026 Guanjie Gao). Citation metadata is provided in [`CITATION.cff`](CITATION.cff).
+
+If you use this formalization, please cite the archived `v1.0.0` release:
+
+```bibtex
+@software{gao_2026_polycollatz_lean4,
+  author       = {Gao, Guanjie},
+  title        = {{Exact Stopping Times and Super-Linear Lower Bounds for the Polynomial Collatz Map over $\mathbb{F}_2[x]$ (Lean 4 Formalization)}},
+  year         = {2026},
+  version      = {v1.0.0},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24985837},
+  url          = {https://doi.org/10.5281/zenodo.24985837}
+}
+```

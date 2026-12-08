@@ -9,6 +9,7 @@ authors:
     orcid: "https://orcid.org/0009-0001-7122-2466"
     email: "gaoguanjienku@mail.nankai.edu.cn"
 license: Apache-2.0
+doi: "10.5281/zenodo.24985837"
 repository-code: "https://github.com/gaoguanjie/poly-collatz-lean4"
 keywords:
   - Polynomial Collatz map
