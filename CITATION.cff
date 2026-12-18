@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 title: "Exact Stopping Times and Super-Linear Lower Bounds for the Polynomial Collatz Map over F_2[x] (Lean 4 Formalization)"
-message: "If you use this formalization, please cite it using the metadata from this file."
+message: "Cite the Hexagon preprint for the mathematical results and the Zenodo release for the Lean formalization."
 type: software
+version: "1.0.0"
 authors:
   - family-names: Gao
     given-names: Guanjie
@@ -19,7 +20,8 @@ keywords:
   - Mathlib4
   - Lucas's theorem
 preferred-citation:
-  type: article
+  type: unpublished
+  status: preprint
   title: "Exact Stopping Times and Super-Linear Lower Bounds for the Polynomial Collatz Map over F_2[x]"
   authors:
     - family-names: Gao
@@ -28,5 +30,6 @@ preferred-citation:
       orcid: "https://orcid.org/0009-0001-7122-2466"
       email: "gaoguanjienku@mail.nankai.edu.cn"
   year: 2026
-  journal: "Finite Fields and Their Applications"
-  notes: "Submitted manuscript"
+  version: "v2"
+  url: "https://hexagonmath.org/2612.02864v2"
+  notes: "Hexagon preprint, hexagon:2612.02864v2"
