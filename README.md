@@ -50,17 +50,17 @@ lake env lean PolyCollatz.lean
 
 ## Summary of Formalized Results
 
-The library represents $\mathbb{F}_2[x]$ as `(ZMod 2)[X]`. A polynomial $f$ is **odd** if $f(0)=1$. Write $t_{\min}(f,F)$ for the least nonnegative integer $t$ such that $F^{[t]}(f)=1$, when such a time exists. In Lean, [`stopTime F f`](PolyCollatz/Basic.lean#L127) defaults to zero if $f$ never reaches $1$. The [specification guide](SPEC_MAPPING.md) explains how the theorems establish termination.
+The library represents $\mathbb F_2[x]$ as `(ZMod 2)[X]`. A polynomial $f$ is **odd** if $f(0)=1$. Write $t_{\min}(f,F)$ for the least nonnegative integer $t$ such that $F^{[t]}(f)=1$, when such a time exists. In Lean, [`stopTime F f`](PolyCollatz/Basic.lean#L127) defaults to zero if $f$ never reaches $1$. The [specification guide](SPEC_MAPPING.md) explains how the theorems establish termination.
 
 ### Termination, reversal and conjugacy
 
-The [standard map $T$ and shortcut map $T_1$](PolyCollatz/Basic.lean#L95-L99) reach $1$ from every nonzero input. The [universal identity](PolyCollatz/Duality.lean#L507) holds for every $f\ne 0$.
+The [standard map *T* and shortcut map *T*<sub>1</sub>](PolyCollatz/Basic.lean#L95-L99) reach $1$ from every nonzero input. The [universal identity](PolyCollatz/Duality.lean#L507) holds for every $f\ne 0$.
 
 $$
 2t_{\min}(f,T_1)=t_{\min}(f,T)+\deg f.
 $$
 
-For **odd** $f$, the accelerated map $T_3$ and its reversal dual $S_3$ also reach $1$. Put $r=t_{\min}(\operatorname{rev}(f),S_3)$, where $\operatorname{rev}(f)=x^{\deg f}f(x^{-1})$. Reversal determines the stopping times for [$T_3$](PolyCollatz/Duality.lean#L285) and for [$T_1$ and $T$](PolyCollatz/Duality.lean#L451-L457).
+For **odd** $f$, the accelerated map $T_3$ and its reversal dual $S_3$ also reach $1$. Put $r=t_{\min}(\mathrm{rev}(f),S_3)$, where $\mathrm{rev}(f)=x^{\deg f}f(x^{-1})$. Reversal determines the stopping times for [*T*<sub>3</sub>](PolyCollatz/Duality.lean#L285) and for [*T*<sub>1</sub> and *T*](PolyCollatz/Duality.lean#L451-L457).
 
 $$
 t_{\min}(f,T_3)=r,\qquad
@@ -168,7 +168,7 @@ The Lean formalization is available under the [Apache License 2.0](LICENSE). Cop
 
 ### Cite the paper
 
-Guanjie Gao. *Exact Stopping Times and Super-Linear Lower Bounds for the Polynomial Collatz Map over $\mathbb{F}_2[x]$*. Hexagon preprint [2612.02864v2](https://hexagonmath.org/2612.02864v2), 2026.
+Guanjie Gao. *Exact Stopping Times and Super-Linear Lower Bounds for the Polynomial Collatz Map over* $\mathbb{F}_2[x]$. Hexagon preprint [2612.02864v2](https://hexagonmath.org/2612.02864v2), 2026.
 
 ### Cite the formalization
 
